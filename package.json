@@ -38,14 +38,14 @@
     "drills": "pnpm --filter @gst/drills test"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@changesets/cli": "^3.1.0",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "prettier": "^3.9.10",
-    "turbo": "^2.11.10",
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.2",
+    "turbo": "^2.11.13",
     "typescript": "~6.0.0",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }

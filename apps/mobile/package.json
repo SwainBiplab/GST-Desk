@@ -34,16 +34,16 @@
     "@capacitor/share": "^8.0.3",
     "@capacitor/splash-screen": "^8.0.2",
     "@capacitor/status-bar": "^8.0.4",
-    "@powersync/capacitor": "^0.10.0",
-    "@powersync/web": "^2.6.0"
+    "@powersync/capacitor": "^0.10.1",
+    "@powersync/web": "^2.7.0"
   },
   "devDependencies": {
     "@capacitor/cli": "^8.6.0",
     "@gst/config": "workspace:*",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "cross-env": "^10.1.0",
     "eslint": "^9.39.0",
     "typescript": "~6.0.0",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
